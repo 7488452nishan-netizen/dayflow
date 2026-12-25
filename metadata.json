@@ -1,0 +1,6 @@
+{
+  "name": "DayFlow",
+  "description": "Offline-first personal daily planning, scheduling, reminders, and productivity analytics app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

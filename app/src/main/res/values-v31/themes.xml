@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.MyApplication" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">#0B0B10</item>
+        <item name="android:windowSplashScreenBackground">#0B0B10</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/avd_dayflow_splash</item>
+        <item name="android:windowSplashScreenAnimationDuration">500</item>
+    </style>
+</resources>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+
+    <aapt:attr name="android:drawable">
+        <vector
+            android:width="288dp"
+            android:height="288dp"
+            android:viewportWidth="288"
+            android:viewportHeight="288">
+
+            <group
+                android:name="logo_group"
+                android:pivotX="144"
+                android:pivotY="144"
+                android:scaleX="0.88"
+                android:scaleY="0.88">
+
+                <!-- Outer Orbital Ring -->
+                <path
+                    android:name="orbit_ring"
+                    android:pathData="M144,64 A80,80 0 1,1 143.9,64 Z"
+                    android:strokeWidth="5"
+                    android:strokeColor="#8B5CF6"
+                    android:strokeLineCap="round"
+                    android:trimPathEnd="0" />
+
+                <!-- Flowing Geometric D Spine + Arc -->
+                <path
+                    android:name="d_flow_stroke"
+                    android:pathData="M114,104 L114,184 L138,184 C166,184 184,166 184,144 C184,122 166,104 138,104 Z"
+                    android:strokeWidth="9"
+                    android:strokeColor="#EDE9FE"
+                    android:strokeLineCap="round"
+                    android:strokeLineJoin="round"
+                    android:trimPathEnd="0" />
+
+                <!-- Inner Kinetic Flow Wave -->
+                <path
+                    android:name="wave_ribbon"
+                    android:pathData="M100,152 C118,132 138,166 164,136 C172,127 180,126 188,132"
+                    android:strokeWidth="7"
+                    android:strokeColor="#38BDF8"
+                    android:strokeLineCap="round"
+                    android:trimPathEnd="0" />
+            </group>
+        </vector>
+    </aapt:attr>
+
+    <target android:name="orbit_ring">
+        <aapt:attr name="android:animation">
+            <objectAnimator
+                android:propertyName="trimPathEnd"
+                android:duration="450"
+                android:valueFrom="0"
+                android:valueTo="1"
+                android:valueType="floatType"
+                android:interpolator="@android:interpolator/fast_out_slow_in" />
+        </aapt:attr>
+    </target>
+
+    <target android:name="d_flow_stroke">
+        <aapt:attr name="android:animation">
+            <objectAnimator
+                android:propertyName="trimPathEnd"
+                android:startOffset="60"
+                android:duration="420"
+                android:valueFrom="0"
+                android:valueTo="1"
+                android:valueType="floatType"
+                android:interpolator="@android:interpolator/fast_out_slow_in" />
+        </aapt:attr>
+    </target>
+
+    <target android:name="wave_ribbon">
+        <aapt:attr name="android:animation">
+            <objectAnimator
+                android:propertyName="trimPathEnd"
+                android:startOffset="140"
+                android:duration="360"
+                android:valueFrom="0"
+                android:valueTo="1"
+                android:valueType="floatType"
+                android:interpolator="@android:interpolator/fast_out_slow_in" />
+        </aapt:attr>
+    </target>
+
+    <target android:name="logo_group">
+        <aapt:attr name="android:animation">
+            <set android:ordering="together">
+                <objectAnimator
+                    android:propertyName="scaleX"
+                    android:duration="450"
+                    android:valueFrom="0.88"
+                    android:valueTo="1.0"
+                    android:valueType="floatType"
+                    android:interpolator="@android:interpolator/overshoot" />
+                <objectAnimator
+                    android:propertyName="scaleY"
+                    android:duration="450"
+                    android:valueFrom="0.88"
+                    android:valueTo="1.0"
+                    android:valueType="floatType"
+                    android:interpolator="@android:interpolator/overshoot" />
+            </set>
+        </aapt:attr>
+    </target>
+</animated-vector>
